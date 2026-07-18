@@ -1,0 +1,6 @@
+{
+  "name": "Apa Nak Makan Tonight?",
+  "description": "A fun and simple tool to help you decide what Malaysian dish to eat tonight.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
